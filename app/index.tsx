@@ -36,14 +36,10 @@ export default function BitolaFio() {
 
   function calcularBitola() {
     if (corrente && distancia) {
-      // Convertendo as entradas para números
-      const correnteValor = parseFloat(corrente);  // Corrente em amperes
-      const distanciaValor = parseFloat(distancia);  // Distância em metros
 
-      // Calculando a bitola para 110V
+      const correnteValor = parseFloat(corrente); 
+      const distanciaValor = parseFloat(distancia);  
       const bitola110 = (2 * correnteValor * distanciaValor) / 294.64;
-
-      // Calculando a bitola para 220V
       const bitola220 = (2 * correnteValor * distanciaValor) / 510.4;
 
       setResultado(
